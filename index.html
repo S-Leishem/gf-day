@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Girlfriend Day Surprise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800&family=Chewy&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+  <div class="bg"></div>
+  <div class="sparkles" aria-hidden="true"></div>
+  <div id="hearts" class="hearts" aria-hidden="true"></div>
+
+  <main class="screen">
+    <section class="card intro reveal">
+      <p class="tag">A little love page</p>
+      <h1>Happy National Girlfriend Day</h1>
+      <p class="lead">Made with pink, blue, tiny hearts, and one super cute teddy bear.</p>
+
+      <div class="teddy" aria-hidden="true">
+        <div class="ear ear-left"></div>
+        <div class="ear ear-right"></div>
+        <div class="head">
+          <span class="eye eye-left"></span>
+          <span class="eye eye-right"></span>
+          <span class="snout"></span>
+          <span class="blush blush-left"></span>
+          <span class="blush blush-right"></span>
+        </div>
+      </div>
+
+      <button id="surpriseBtn" class="btn">click here for a surprice</button>
+    </section>
+  </main>
+
+  <div id="messagePopup" class="popup" role="dialog" aria-modal="true" aria-labelledby="popupTitle" hidden>
+    <div class="popup-box">
+      <h2 id="popupTitle">Happy national girlfriend day</h2>
+      <p>Today is your day, pretty smile.</p>
+      <button id="goOptionsBtn" class="btn">Continue</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
